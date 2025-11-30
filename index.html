@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .wrapper {
+        width: 100vw;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        user-select: none;
+      }
+      ul {
+        list-style: none;
+        border: 1px solid blue;
+        padding: 50px 30px;
+        margin: 100px 0;
+      }
+      li {
+        margin: 15px 0;
+        font-size: 24px;
+        padding: 15px 5px;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 200px;
+      }
+      .up {
+        color: white;
+        background: rgb(40, 160, 40);
+        padding: 6px;
+        border-radius: 12px;
+      }
+      .down {
+        color: white;
+        background-color: rgb(231, 68, 68);
+        padding: 6px;
+        border-radius: 12px;
+      }
+      .up,
+      .down {
+        cursor: pointer;
+      }
+      .context-menu {
+        position: absolute;
+        width: 150px;
+        display: none;
+      }
+      p {
+        padding: 20px;
+        background-color: rgb(170, 166, 166);
+        border-bottom: 1px solid #5d6a77;
+        color: white;
+        cursor: pointer;
+        transition: 0.5s;
+        font-size: 20px;
+      }
+      p:hover {
+        background: #5cda5f;
+      }
+      .selected {
+        outline: 2px solid purple;
+        background-color: purple;
+        color: aqua;
+      }
+      .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.319);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        display: none;
+      }
+      input {
+        padding: 10px;
+      }
+      button {
+        padding: 10px;
+      }
+      form {
+        padding: 5px 2px;
+        background: white;
+        border-radius: 5px;
+        display: flex;
+        gap: 10px;
+        position: fixed;
+      }
+      .btn {
+        display: flex;
+        gap: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <ul>
+        <li>
+          <span class="textItem">Item 1</span>
+          <div class="btn">
+            <span class="up">Up</span>
+            <span class="down">Down</span>
+          </div>
+        </li>
+        <li>
+          <span class="textItem">Item 2</span>
+          <div class="btn">
+            <span class="up">Up</span>
+            <span class="down">Down</span>
+          </div>
+        </li>
+        <li>
+          <span class="textItem">Item 3</span>
+          <div class="btn">
+            <span class="up">Up</span>
+            <span class="down">Down</span>
+          </div>
+        </li>
+        <li>
+          <span class="textItem">Item 4</span>
+          <div class="btn">
+            <span class="up">Up</span>
+            <span class="down">Down</span>
+          </div>
+        </li>
+        <li>
+          <span class="textItem">Item 5</span>
+          <div class="btn">
+            <span class="up">Up</span>
+            <span class="down">Down</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="context-menu">
+      <p class="rename">Rename</p>
+      <p class="delete">Delete</p>
+    </div>
+    <div class="overlay">
+      <form>
+        <input type="text" />
+        <button>Save</button>
+      </form>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
